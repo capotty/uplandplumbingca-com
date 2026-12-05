@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uplandplumbingca.com/sitemap.xml
